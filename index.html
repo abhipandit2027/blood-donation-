@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LifeLink | Blood Donation Platform</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<!-- Font Awesome -->
+
+<link 
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+
+<div class="logo">
+
+🩸 LifeLink
+
+</div>
+
+
+
+<ul>
+
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#donors">Find Blood</a></li>
+
+<li><a href="#request">Request</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+
+</ul>
+
+
+
+<button onclick="openLogin()">
+
+Login
+
+</button>
+
+
+</nav>
+
+
+
+
+
+<!-- HERO SECTION -->
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-text">
+
+
+<h1>
+
+Every Drop Can <span>Save A Life</span>
+
+</h1>
+
+
+<p>
+
+A platform connecting blood donors,
+patients and hospitals during emergencies.
+
+</p>
+
+
+<div>
+
+
+<button class="primary">
+
+Find Blood
+
+</button>
+
+
+
+<button class="secondary">
+
+Become Donor
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="blood-icon">
+
+
+<i class="fa-solid fa-droplet"></i>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- STATISTICS -->
+
+
+<section class="stats">
+
+
+<div>
+
+<h2>5000+</h2>
+
+<p>Active Donors</p>
+
+</div>
+
+
+
+<div>
+
+<h2>2500+</h2>
+
+<p>Lives Saved</p>
+
+</div>
+
+
+
+<div>
+
+<h2>200+</h2>
+
+<p>Hospitals</p>
+
+</div>
+
+
+
+<div>
+
+<h2>50+</h2>
+
+<p>Cities</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- HOW IT WORKS -->
+
+
+<section class="section" id="about">
+
+
+<h1>
+How LifeLink Works
+</h1>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<h3>
+Register
+</h3>
+
+<p>
+Create donor or patient account
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+
+<h3>
+Find Donor
+</h3>
+
+
+<p>
+Search nearby blood donors
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-heart"></i>
+
+
+<h3>
+Donate
+</h3>
+
+
+<p>
+Save someone's life
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FIND DONORS -->
+
+
+<section class="section" id="donors">
+
+
+<h1>
+Available Donors
+</h1>
+
+
+<div class="donor-container">
+
+
+
+<div class="donor-card">
+
+
+<h3>
+Rahul Sharma
+</h3>
+
+
+<p>
+
+Blood Group:
+<b>O+</b>
+
+</p>
+
+
+<p>
+
+📍 Lucknow
+
+</p>
+
+
+<button>
+
+Contact
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="donor-card">
+
+
+<h3>
+Amit Singh
+</h3>
+
+
+<p>
+
+Blood Group:
+<b>B+</b>
+
+</p>
+
+
+<p>
+
+📍 Delhi
+
+</p>
+
+
+<button>
+
+Contact
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="donor-card">
+
+
+<h3>
+Priya Verma
+</h3>
+
+
+<p>
+
+Blood Group:
+<b>A+</b>
+
+</p>
+
+
+<p>
+
+📍 Kanpur
+
+</p>
+
+
+<button>
+
+Contact
+
+</button>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- REQUEST BLOOD -->
+
+
+<section class="request" id="request">
+
+
+<h1>
+Emergency Blood Request 🚨
+</h1>
+
+
+<p>
+Need blood urgently? Submit request now.
+</p>
+
+
+<form>
+
+
+<input 
+type="text"
+placeholder="Patient Name">
+
+
+<input
+type="text"
+placeholder="Blood Group">
+
+
+<input
+type="text"
+placeholder="Hospital Name">
+
+
+
+<select>
+
+<option>
+Urgency Level
+</option>
+
+
+<option>
+Emergency
+</option>
+
+
+<option>
+Normal
+</option>
+
+
+</select>
+
+
+
+<button onclick="submitRequest()">
+
+Submit Request
+
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- HOSPITALS -->
+
+
+<section class="section">
+
+
+<h1>
+Partner Hospitals
+</h1>
+
+
+
+<div class="hospital">
+
+
+<div>
+
+🏥 Apollo Hospital
+
+</div>
+
+
+
+<div>
+
+🏥 City Care Hospital
+
+</div>
+
+
+
+<div>
+
+🏥 Life Hospital
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- COMMUNITY -->
+
+
+<section class="community">
+
+
+<h1>
+Success Stories ❤️
+</h1>
+
+
+<p>
+
+"Arjun donated blood and helped save a life."
+
+</p>
+
+
+<p>
+
+"Thousands of donors are creating impact."
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer id="contact">
+
+
+<h2>
+LifeLink 🩸
+</h2>
+
+
+<p>
+
+Every donation matters.
+
+</p>
+
+
+<p>
+
+© 2026 LifeLink
+
+</p>
+
+
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
